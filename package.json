@@ -1,0 +1,22 @@
+{
+  "name": "sentinel-pay",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "M-PESA SMS transaction analyzer — parse, forensic anomaly review, CSV export. Client-side only.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node test/parser.test.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
